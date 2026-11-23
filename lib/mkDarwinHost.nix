@@ -54,7 +54,6 @@ inputs.darwin.lib.darwinSystem {
         isHidden = lib.mkDefault false;
       };
     }
-    inputs.mac-app-util.darwinModules.default
     inputs.home-manager.darwinModules.home-manager
     systemModule
     {
@@ -63,7 +62,6 @@ inputs.darwin.lib.darwinSystem {
       # Home features are aspect modules selected per-host (see the caller's
       # homeAspects list). Order is not significant.
       home-manager.sharedModules = homeAspects ++ [
-        inputs.mac-app-util.homeManagerModules.default
         inputs.nixCats.homeModule
       ];
       home-manager.users.dario.imports = [ homeModule ];
